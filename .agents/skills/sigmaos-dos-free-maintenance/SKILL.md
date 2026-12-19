@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dos-free-maintenance
-description: Maintain SigmaOS-dos-free (system): FreeDOS compatibility and real-mode execution bridge for SigmaOS
+description: "Maintain SigmaOS-dos-free (system): FreeDOS compatibility and real-mode execution bridge for SigmaOS"
 ---
 
 # SigmaOS-dos-free Maintenance & Parity Skill
