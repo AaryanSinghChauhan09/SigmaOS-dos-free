@@ -4,7 +4,7 @@ FreeDOS compatibility and real-mode execution bridge for SigmaOS
 
 ## Overview
 
-`SigmaOS-dos-free` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-dos-free` — FreeDOS compatibility and real-mode execution bridge for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
